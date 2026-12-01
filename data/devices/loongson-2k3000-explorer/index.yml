@@ -1,0 +1,14 @@
+name:
+  en: Loongson 2K3000 "Explorer"
+  zh: 龙芯 2K3000 探索者开发板
+  de: Loongson 2K3000 „Explorer“-Entwicklungsboard
+  fr: Carte de développement Loongson 2K3000 "Explorer"
+  ru: Плата для разработки Loongson 2K3000 "Explorer"
+family: 2k3000
+category: board
+image: /images/devices/loongson-2k3000-explorer.thumbnail.webp
+spec: "2K3000 @ 2.2GHz"
+tags:
+  - dev-board
+downloads:
+  - board-manual-loongson-2k3000-explorer-v1.2.1-zh
