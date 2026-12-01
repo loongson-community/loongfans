@@ -92,6 +92,7 @@ export default {
   downloadTypeDatasheet: "Datasheet",
   downloadTypeReferenceManual: "Reference Manual",
   downloadTypeUserManual: "User Manual",
+  downloadTypeBoardManual: "Board Manual",
   downloadTypeSchematicDiagram: "Schematic Diagram",
   downloadTypeSdk: "SDK",
 
