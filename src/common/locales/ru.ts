@@ -92,6 +92,7 @@ export default {
   downloadTypeDatasheet: "Технические характеристики",
   downloadTypeReferenceManual: "Справочное руководство",
   downloadTypeUserManual: "Руководство пользователя",
+  downloadTypeBoardManual: "Руководство по плате",
   downloadTypeSchematicDiagram: "Схематическое изображение",
   downloadTypeSdk: "Набор средств разработки программного обеспечения (SDK)",
 

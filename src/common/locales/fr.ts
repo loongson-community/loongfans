@@ -86,6 +86,7 @@ export default {
   downloadTypeDatasheet: "Fiche technique",
   downloadTypeReferenceManual: "Manuel de référence",
   downloadTypeUserManual: "Manuel d'utilisation",
+  downloadTypeBoardManual: "Manuel de la carte",
   downloadTypeSchematicDiagram: "Schéma",
   downloadTypeSdk: "Kit de développement logiciel (SDK)",
 

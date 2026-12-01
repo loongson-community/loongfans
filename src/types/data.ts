@@ -257,6 +257,7 @@ export enum DownloadType {
   Datasheet = "datasheet",
   ReferenceManual = "reference-manual",
   UserManual = "user-manual",
+  BoardManual = "board-manual",
   SchematicDiagram = "schematic-diagram",
   SDK = "sdk",
 }

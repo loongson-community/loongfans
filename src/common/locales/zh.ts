@@ -83,6 +83,7 @@ export default {
   downloadTypeDatasheet: "数据手册",
   downloadTypeReferenceManual: "参考手册",
   downloadTypeUserManual: "用户手册",
+  downloadTypeBoardManual: "板卡手册",
   downloadTypeSchematicDiagram: "原理图",
   downloadTypeSdk: "SDK",
 

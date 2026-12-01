@@ -60,6 +60,7 @@ const downloadTypeTitles = computed(() => ({
   [DownloadType.Datasheet]: t("downloadTypeDatasheet"),
   [DownloadType.ReferenceManual]: t("downloadTypeReferenceManual"),
   [DownloadType.UserManual]: t("downloadTypeUserManual"),
+  [DownloadType.BoardManual]: t("downloadTypeBoardManual"),
   [DownloadType.SchematicDiagram]: t("downloadTypeSchematicDiagram"),
   [DownloadType.SDK]: t("downloadTypeSdk"),
 }))
