@@ -1,7 +1,7 @@
 <template #introduction>
 
 ::::info
-Loongson 2K3000 «Explorer» — это платформенный продукт на базе процессора Loongson 2K3000.
+Loongson 2K3000 "Explorer" — это отладочная плата на базе процессора Loongson 2K3000.
 ::::
 
 </template>
