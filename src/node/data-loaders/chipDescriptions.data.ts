@@ -1,5 +1,6 @@
 import {
   createMarkdownRenderer,
+  disposeMdItInstance,
   defineLoader,
   mergeMarkdownLocales,
   type MarkdownRenderer,
@@ -91,13 +92,17 @@ export default defineLoader({
     )
 
     const data = {} as ChipDescriptionsData
-    for (const [locale, messages] of Object.entries(helpMessages) as [
-      SupportedLanguage,
-      HelpMessages,
-    ][]) {
-      data[locale] = Object.fromEntries(
-        await renderHelpEntries(md, messages),
-      ) as Record<HelpKey, string>
+    try {
+      for (const [locale, messages] of Object.entries(helpMessages) as [
+        SupportedLanguage,
+        HelpMessages,
+      ][]) {
+        data[locale] = Object.fromEntries(
+          await renderHelpEntries(md, messages),
+        ) as Record<HelpKey, string>
+      }
+    } finally {
+      disposeMdItInstance()
     }
     return data
   },
