@@ -1,4 +1,6 @@
 import { readFile } from "node:fs/promises"
+import { join } from "node:path"
+import { fileURLToPath } from "node:url"
 
 import type { RouteModule } from "vitepress"
 // VitePress resolves dynamic routes *so* early (`resolvePages()` is called
@@ -48,7 +50,7 @@ class RouteCompiler {
     item: DeviceInfoItem,
     devicesDir: string,
   ): Promise<DevicePageRouteConfig> {
-    const contentPath = `${devicesDir}${deviceID}/${this.contentSuffix}`
+    const contentPath = join(devicesDir, deviceID, this.contentSuffix)
     const content = await readFile(contentPath, "utf-8")
 
     return {
@@ -80,8 +82,9 @@ export const makeRouteModule = (locale: string): RouteModule => {
       const generator = new DatabaseGenerator()
       const devicesDB = await generator.generateDeviceDatabase()
 
-      const devicesDir = new URL("../../../data/devices/", import.meta.url)
-        .pathname
+      const devicesDir = fileURLToPath(
+        new URL("../../../data/devices/", import.meta.url),
+      )
       const c = new RouteCompiler(locale)
       return await c.compileRoutes(devicesDB.devices, devicesDir)
     },
