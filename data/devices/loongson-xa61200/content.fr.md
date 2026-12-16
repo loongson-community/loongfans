@@ -17,7 +17,7 @@ Grâce à son excellent rapport qualité-prix à l'époque, elle a été très b
 | Fabricant | Loongson Technology |
 | Format | DTX (203 × 244 mm) |
 | Processeur | 3A6000-HV à 2,5 GHz |
-| Mémoire | DDR4 à 3200 MT/s (2 barrettes DIMM) |
+| Mémoire | DDR4 à 3200 MT/s (2 × barrettes DIMM)<br />Prend en charge les barrettes DIMM non tamponnées (Unbuffered DIMM) |
 | Interfaces (PCIe) | PCIe 3.0 x16 (8 voies)<br />PCIe 3.0 x8 (8 voies)<br />PCIe 3.0 x4 (4 voies) |
 | Interfaces (USB) | USB 3.0 (2 ports intégrés, 2 ports en façade)<br /> USB 2.0 (2 ports intégrés, 4 ports en façade) |
 | Interfaces (stockage) | 1 × NVMe (PCIe 3.0 x4)<br />4 × SATA 3.0 |

@@ -9,7 +9,7 @@ La Loongson 2K3000 « Explorer » est un produit plateforme basé sur le process
 <template #spec>
 
 | Catégorie | Spécifications |
-| ---- | ---- |
+| --- | --- |
 | Fabricant | Loongson Technology |
 | Format | 100 × 80 millimètres |
 | Processeur | 2K3000 à 2,2 GHz |

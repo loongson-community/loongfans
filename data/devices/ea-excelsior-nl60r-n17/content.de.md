@@ -15,7 +15,7 @@ Der EA EXCELSIOR NL60R-N17 ist ein 14-Zoll-Laptop, der auf dem Loongson 3B6000M 
 | Prozessor | 3B6000M mit 2,4 GHz |
 | Bildschirm | 14 Zoll, 2880×1800 (2,8K) oder 1920 × 1200 (WUXGA) |
 | Gewicht | 1,35 kg |
-| Speicher | DDR4 mit 3200 MT/s (1 × SODIMM), kein integrierter Speicher |
+| Speicher | DDR4 mit 3200 MT/s (1 × SODIMM)<br />Unterstützt SO-DIMMs (Small Outline DIMM)<br />Kein integrierter Speicher |
 | Schnittstellen (USB) | 2 × USB 3.0<br />3 × USB-C† |
 | Schnittstellen (Speicher) | 1 × NVMe (PCIe 3.0 x4)<br />1 × NVMe (PCIe 3.0 x1) |
 | Schnittstellen (Netzwerk) | Ein Gigabit-Ethernet |

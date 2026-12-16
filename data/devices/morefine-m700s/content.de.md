@@ -12,7 +12,7 @@ Der Morefine M700S ist ein Mini-PC im Intel-NUC-Stil, der mit einem Loongson 3A6
 | --- | --- |
 | Hersteller | Morefine |
 | Prozessor | 3A6000-HV mit 2,5 GHz |
-| Speicher | DDR4 mit 3200 MT/s (2 × SODIMM) |
+| Speicher | DDR4 mit 3200 MT/s (2 × SODIMM)<br />Unterstützt SO-DIMMs (Small Outline DIMM) |
 | Schnittstellen (USB) | 4 × USB 3.0<br />2 × USB 2.0<br />1 × USB-C |
 | Schnittstellen (Speicher) | 1 × NVMe (PCIe 3.0 x4)<br />1 × SATA 3.0 |
 | Schnittstellen (Netzwerk) | Ein Gigabit-Ethernet |

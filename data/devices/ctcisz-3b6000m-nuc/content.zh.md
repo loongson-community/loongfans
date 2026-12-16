@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | 中科云 |
 | 处理器 | 3B6000M @ 2.5GHz |
-| 内存 | DDR4 @ 3200MT/s (1 × SODIMM) |
+| 内存 | DDR4 @ 3200MT/s (1 × SODIMM)<br />支持小型内存模组 (Small Outline DIMM) |
 | 接口 (USB) | 3 × USB 3.0<br />3 × USB 2.0<br />2 × USB-C† |
 | 接口（存储） | 1 × NVMe (PCIe 3.0 x4) |
 | 接口（网络） | 2 × GbE |

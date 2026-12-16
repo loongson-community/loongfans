@@ -12,7 +12,7 @@ Der CTCISZ 3B6000M NUC ist ein Mini-PC im Intel-NUC-Stil, der mit einem Loongson
 | --- | --- |
 | Hersteller | CTCISZ |
 | Prozessor | 3B6000M mit 2,5 GHz |
-| Speicher | DDR4 mit 3200 MT/s (1 × SODIMM) |
+| Speicher | DDR4 mit 3200 MT/s (1 × SODIMM)<br />Unterstützt SO-DIMMs (Small Outline DIMM) |
 | Schnittstellen (USB) | 3 × USB 3.0<br />3 × USB 2.0<br />2 × USB-C† |
 | Schnittstellen (Speicher) | 1 × NVMe (PCIe 3.0 x4) |
 | Schnittstellen (Netzwerk) | 2 × Gigabit-Ethernet |

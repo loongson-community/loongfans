@@ -17,7 +17,7 @@ Aufgrund seines damals guten Preis-Leistungs-Verhältnisses wurde es von der Anw
 | Hersteller | Loongson Technology |
 | Formfaktor | DTX (203 × 244 mm) |
 | Prozessor | 3A6000-HV mit 2,5 GHz |
-| Speicher | DDR4 mit 3200 MT/s (2 × DIMM) |
+| Speicher | DDR4 mit 3200 MT/s (2 × DIMM)<br />Unterstützt ungepufferte Speichermodule (Unbuffered DIMM) |
 | Schnittstellen (PCIe) | PCIe 3.0 x16 (8 Lanes)<br />PCIe 3.0 x8 (8 Lanes)<br />PCIe 3.0 x4 (4 Lanes) |
 | Schnittstellen (USB) | USB 3.0 (2 × auf der Hauptplatine, 2 × an der Vorderseite)<br />USB 2.0 (2 × auf der Hauptplatine, 4 × an der Vorderseite) |
 | Schnittstellen (Speicher) | 1 × NVMe (PCIe 3.0 x4)<br />4 × SATA 3.0 |
