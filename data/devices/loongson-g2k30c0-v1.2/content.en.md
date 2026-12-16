@@ -9,7 +9,7 @@ The Loongson G2K30C0_V1.2 is a industrial motherboard based on Loongson 2K3000 .
 <template #spec>
 
 | Category | Specification |
-| ---- | ---- |
+| --- | --- |
 | Manufacturer | Loongson Technology |
 | Form Factor | 170×170mm (ITX) |
 | Processor | 2K3000 @ 2.2GHz |

@@ -19,7 +19,7 @@ Par rapport au [XA61200](/en/devices/loongson-xa61200), la carte mère XA61201 :
 | Fabricant | Loongson Technology |
 | Format | DTX (203 × 244 mm) |
 | Processeur | 3A6000-HV à 2,5 GHz |
-| Mémoire | DDR4 à 3200 MT/s (2 × barrettes DIMM), compatible ECC† |
+| Mémoire | DDR4 à 3200 MT/s (2 × barrettes DIMM)<br />Prend en charge les barrettes DIMM non tamponnées (Unbuffered DIMM)<br />Prend en charge les barrettes DIMM non tamponnées avec ECC (ECC Unbuffered DIMM)† |
 | Interfaces (PCIe) | 2 × PCIe 3.0 x16 (8 voies)<br />1 × PCIe 3.0 x4 (4 voies) |
 | Interfaces (USB) | USB 3.0 (2 ports intégrés, 2 ports en façade)<br />USB 2.0 (2 ports intégrés, 4 ports en façade) |
 | Interfaces (stockage) | 1 × NVMe (PCIe 3.0 x4)<br />4 × SATA 3.0 |

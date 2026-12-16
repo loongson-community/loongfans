@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | 中科云 |
 | 处理器 | 3A6000-HV @ 2.5GHz |
-| 内存 | DDR4 @ 3200MT/s (2 × SODIMM) |
+| 内存 | DDR4 @ 3200MT/s (2 × SODIMM)<br />支持小型内存模组 (Small Outline DIMM) |
 | 接口 (USB) | 4 × USB 3.0<br />2 × USB 2.0<br />1 × USB-C |
 | 接口（存储） | 1 × NVMe (PCIe 3.0 x4)<br />1 × SATA 3.0 |
 | 接口（网络） | 2 × GbE |

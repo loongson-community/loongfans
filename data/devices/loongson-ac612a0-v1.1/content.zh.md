@@ -15,7 +15,7 @@
 | 厂商 | 龙芯中科 |
 | 板型 | ATX (244×305mm) |
 | 处理器 | 3C6000/S @ 2.0/2.2GHz |
-| 内存 | DDR4 @ 3200MT/s (4 × DIMM)，支持 RECC |
+| 内存 | DDR4 @ 3200MT/s (4 × DIMM)<br />支持非缓冲内存模组 (Unbuffered DIMM)<br />支持带错误校验功能的非缓冲内存模组 (ECC Unbuffered DIMM)<br />支持带错误校验功能的带寄存器缓冲内存模组 (ECC Registered DIMM) |
 | 接口 (PCIe) | 2 × PCIe 3.0 x16<br />2 × PCIe 3.0 x8 |
 | 接口 (USB) | USB 3.0（2 × 板载、2 × 前面板）<br />USB 2.0（2 × 板载、4 × 前面板） |
 | 接口（存储） | 1 × NVMe (PCIe 3.0 x4)<br />4 × SATA 3.0<br />1 × SFF-8654-4i 接口 |

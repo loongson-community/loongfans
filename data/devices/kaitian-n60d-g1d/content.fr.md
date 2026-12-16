@@ -12,7 +12,7 @@ Le Lenovo Kaitian N60d-G1d est un ordinateur portable de 14 pouces équipé d'un
 | --- | --- |
 | Fabricant | Lenovo Kaitian |
 | Processeur | 3A6000 à 2,0 GHz |
-| Mémoire | DDR4 à 3200 MT/s (1 × SODIMM), pas de mémoire intégrée |
+| Mémoire | DDR4 à 3200 MT/s (1 × SODIMM)<br />Prend en charge les barrettes DIMM de petit format (Small Outline DIMM) |
 | Écran | 14 pouces, 2240 × 1400 (2,2K) ou 1920 × 1200 (WUXGA) |
 | Poids | 1,5 kg |
 | Interfaces (USB) | 2 × USB 3.0<br />2 × USB-C† |

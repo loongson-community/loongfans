@@ -15,7 +15,7 @@ Cette carte mère est un modèle d'entrée de gamme Loongson 3C6000/S, dotée d'
 | Fabricant | Loongson Technology |
 | Format | ATX (244 × 305 mm) |
 | Processeur | 3C6000/S à 2,0/2,2 GHz |
-| Mémoire | DDR4 à 3200 MT/s (4 modules DIMM), compatible avec la technologie RECC |
+| Mémoire | DDR4 à 3200 MT/s (4 × barrettes DIMM)<br />Prend en charge les barrettes DIMM non tamponnées (Unbuffered DIMM)<br />Prend en charge les barrettes DIMM non tamponnées avec ECC (ECC Unbuffered DIMM)<br />Prend en charge les barrettes DIMM enregistrées avec ECC (ECC Registered DIMM) |
 | Interfaces (PCIe) | 2 × PCIe 3.0 x16<br />2 × PCIe 3.0 x8†‡ |
 | Interfaces (USB) | USB 3.0 (2 ports intégrés, 2 ports en façade)<br />USB 2.0 (2 ports intégrés, 4 ports en façade) |
 | Interfaces (stockage) | 1 × NVMe (PCIe 3.0 x4)<br />4 × SATA 3.0<br />1 × interface SFF-8654-4i |

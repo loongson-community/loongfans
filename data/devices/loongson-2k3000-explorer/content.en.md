@@ -9,7 +9,7 @@ The Loongson 2K3000 "Explorer" Board is a development board launched by Loongson
 <template #spec>
 
 | Category | Specification |
-| ---- | ---- |
+| --- | --- |
 | Manufacturer | Loongson Technology |
 | Form Factor | 100×80mm |
 | Processor | 2K3000 @ 2.2GHz |

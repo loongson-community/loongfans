@@ -19,7 +19,7 @@ Im Vergleich zu dem [XA61200](/en/devices/loongson-xa61200), das XA61201-Motherb
 | Hersteller | Loongson Technology |
 | Formfaktor | DTX (203 × 244 mm) |
 | Prozessor | 3A6000-HV mit 2,5 GHz |
-| Speicher | DDR4 mit 3200 MT/s (2 × DIMM), unterstützt ECC† |
+| Speicher | DDR4 mit 3200 MT/s (2 × DIMM)<br />Unterstützt ungepufferte Speichermodule (Unbuffered DIMM)<br />Unterstützt ungepufferte Speichermodule mit ECC-Fehlerkorrektur (ECC Unbuffered DIMM)† |
 | Schnittstellen (PCIe) | 2 × PCIe 3.0 x16 (8 Lanes)<br />1 × PCIe 3.0 x4 (4 Lanes) |
 | Schnittstellen (USB) | USB 3.0 (2 × auf der Hauptplatine, 2 × an der Vorderseite)<br />USB 2.0 (2 × auf der Hauptplatine, 4 × an der Vorderseite) |
 | Schnittstellen (Speicher) | 1 × NVMe (PCIe 3.0 x4)<br />4 × SATA 3.0 |

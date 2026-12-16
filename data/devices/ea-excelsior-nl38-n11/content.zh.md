@@ -17,7 +17,7 @@
 | 处理器 | 3A6000 @ 2.0GHz |
 | 屏幕 | 14 英寸，2240×1400 (2.2K) 或 1920x1200 (WUXGA) |
 | 重量 | 1.4kg |
-| 内存 | DDR4 @ 3200MT/s (1 × SODIMM)，无板载内存 |
+| 内存 | DDR4 @ 3200MT/s (1 × SODIMM)<br />支持小型内存模组 (Small Outline DIMM)<br />无板载内存 |
 | 接口 (USB) | 2 × USB 3.0<br />2 × USB-C† |
 | 接口（存储） | 1 × NVMe (PCIe 3.0 x4) |
 | 接口（网络） | 1 × GbE |

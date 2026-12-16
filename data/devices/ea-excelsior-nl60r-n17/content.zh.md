@@ -15,7 +15,7 @@
 | 处理器 | 3B6000M @ 2.4GHz |
 | 屏幕 | 14 英寸，2880×1800 (2.8K) 或 1920x1200 (WUXGA) |
 | 重量 | 1.35kg |
-| 内存 | DDR4 @ 3200MT/s (1 × SODIMM)，无板载内存，最大支持 64 GB |
+| 内存 | DDR4 @ 3200MT/s (1 × SODIMM)<br />支持小型内存模组 (Small Outline DIMM)<br />无板载内存 |
 | 接口 (USB) | 2 × USB 3.0<br />3 × USB-C† |
 | 接口（存储） | 1 × NVMe (PCIe 3.0 x4)<br />1 × NVMe (PCIe 3.0 x1) |
 | 接口（网络） | 1 × GbE |

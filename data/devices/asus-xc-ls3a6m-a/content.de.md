@@ -15,7 +15,7 @@ Dieses Motherboard wurde von ASUS entwickelt und vertrieben und gehört zu den e
 | Hersteller | ASUS |
 | Formfaktor | DTX (203 × 244 mm) |
 | Prozessor | 3A6000-HV mit 2,5 GHz |
-| Speicher | DDR4 mit 3200 MT/s (2 × DIMM) |
+| Speicher | DDR4 mit 3200 MT/s (2 × DIMM)<br />Unterstützt ungepufferte Speichermodule (Unbuffered DIMM) |
 | Schnittstellen (PCIe) | PCIe 3.0 x1 (x1-Lanes)<br />PCIe 3.0 x16 (x8-Lanes)<br />PCIe 3.0 x8 (x8-Lanes)<br />PCIe 3.0 x8 (x4-Lanes) |
 | Schnittstellen (USB) | USB 3.0 (2 × auf der Hauptplatine, 3 × an der Vorderseite)<br />USB 2.0 (4 × auf der Hauptplatine, 1 × an der Vorderseite) |
 | Schnittstellen (Speicher) | 1 × NVMe (PCIe 3.0 x4)<br />4 × SATA 3.0 |
