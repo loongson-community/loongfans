@@ -120,7 +120,7 @@
 <script setup lang="ts">
 import { ref, computed } from "vue"
 import { useI18n } from "vue-i18n"
-import { Button, Panel, Divider } from "primevue"
+import { Button, Panel, Divider } from "openvue"
 import IconDownload from "~icons/material-symbols/download"
 import IconOpenInNew from "~icons/material-symbols/open-in-new"
 import IconExpandMore from "~icons/material-symbols/expand-more"

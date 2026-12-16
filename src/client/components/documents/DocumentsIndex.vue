@@ -9,7 +9,7 @@
 </template>
 
 <script setup lang="ts">
-import Divider from "primevue/divider"
+import Divider from "openvue/divider"
 import { documentSections } from "@src/common/documents"
 import DownloadList from "../downloads/DownloadList.vue"
 </script>

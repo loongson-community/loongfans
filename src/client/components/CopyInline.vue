@@ -7,7 +7,7 @@
 
 <script setup lang="ts">
 import { computed } from "vue"
-import { useToast } from "primevue/usetoast"
+import { useToast } from "openvue/usetoast"
 import IconContentCopy from "~icons/material-symbols/content-copy"
 
 const props = defineProps<{ text: string; type: string }>()

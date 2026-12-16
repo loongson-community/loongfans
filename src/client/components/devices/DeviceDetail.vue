@@ -33,11 +33,11 @@
 </template>
 
 <script setup lang="ts">
-import Tab from "primevue/tab"
-import TabList from "primevue/tablist"
-import TabPanel from "primevue/tabpanel"
-import TabPanels from "primevue/tabpanels"
-import Tabs from "primevue/tabs"
+import Tab from "openvue/tab"
+import TabList from "openvue/tablist"
+import TabPanel from "openvue/tabpanel"
+import TabPanels from "openvue/tabpanels"
+import Tabs from "openvue/tabs"
 import { computed } from "vue"
 import { useI18n } from "vue-i18n"
 

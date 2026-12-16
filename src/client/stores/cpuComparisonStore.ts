@@ -1,7 +1,7 @@
 import { computed, getCurrentInstance, onMounted, ref } from "vue"
 import { useI18n } from "vue-i18n"
 import { defineStore } from "pinia"
-import { useToast } from "primevue/usetoast"
+import { useToast } from "openvue/usetoast"
 
 export const useCPUComparisonStore = defineStore("cpuComparison", () => {
   const compareList = ref<string[]>([])

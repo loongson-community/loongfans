@@ -51,7 +51,7 @@
 import { ref, computed } from "vue"
 import { useData, useRouter } from "vitepress"
 import { useI18n } from "vue-i18n"
-import { Button, Popover } from "primevue"
+import { Button, Popover } from "openvue"
 import IconTranslate from "~icons/material-symbols/translate"
 import {
   getLocalePrefix,

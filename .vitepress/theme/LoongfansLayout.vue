@@ -18,8 +18,8 @@
 import { onMounted, watch } from "vue"
 import { useData, useRouter } from "vitepress"
 import { useI18n } from "vue-i18n"
-import DynamicDialog from "primevue/dynamicdialog"
-import Toast from "primevue/toast"
+import DynamicDialog from "openvue/dynamicdialog"
+import Toast from "openvue/toast"
 import ChildHeader from "@src/client/components/ChildHeader.vue"
 import ChildFooter from "@src/client/components/ChildFooter.vue"
 import {

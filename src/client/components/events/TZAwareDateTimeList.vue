@@ -1,10 +1,9 @@
 <template>
   <ul>
     <li v-for="row in rows" :key="row.id">
-      <strong>{{ row.label }}</strong
-      ><span :class="{ 'different-day': row.differentDay }">{{
-        row.formatted
-      }}</span
+      <strong>{{ row.label }}</strong><span
+        :class="{ 'different-day': row.differentDay }"
+        >{{ row.formatted }}</span
       >{{ row.extraNotice }}
     </li>
   </ul>

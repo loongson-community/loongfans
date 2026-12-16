@@ -626,7 +626,7 @@
 <script setup lang="ts">
 import { computed } from "vue"
 import { useI18n } from "vue-i18n"
-import Button from "primevue/button"
+import Button from "openvue/button"
 
 import chipsDB from "virtual:loongfans-data/chips"
 import { useCPUComparisonStore } from "@src/client/stores/cpuComparisonStore"
