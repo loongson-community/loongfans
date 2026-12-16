@@ -9,7 +9,7 @@
     "strict": true,
     "skipLibCheck": true,
     "noEmit": true,
-    "types": ["unplugin-icons/types/vue"],
+    "types": ["vite/client", "unplugin-icons/types/vue"],
     "paths": {
       "@/*": ["./pages/*"],
       "@data/*": ["./data/*"],

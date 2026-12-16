@@ -31,7 +31,7 @@
 
 <script setup lang="ts">
 import { computed } from "vue"
-import { Button } from "primevue"
+import { Button } from "openvue"
 import { useCPUComparisonStore } from "@src/client/stores/cpuComparisonStore"
 
 const props = defineProps<{

@@ -20,8 +20,7 @@
         :href="currentWemeet.link"
         target="_blank"
         rel="noreferrer"
-        >{{ t("zhBiweeklyWemeetLink") }}</a
-      >｜<a
+        >{{ t("zhBiweeklyWemeetLink") }}</a>｜<a
         v-if="slideLink !== null"
         :href="slideLink"
         target="_blank"

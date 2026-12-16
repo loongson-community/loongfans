@@ -25,7 +25,7 @@
 </template>
 
 <script setup lang="ts">
-import { Badge } from "primevue"
+import { Badge } from "openvue"
 import IconOpenInNew from "~icons/material-symbols/open-in-new"
 import IconQrCode2 from "~icons/material-symbols/qr-code-2"
 

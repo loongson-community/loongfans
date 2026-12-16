@@ -1,10 +1,10 @@
 import { uneval } from "devalue"
 import { createPinia } from "pinia"
-import Material from "@primeuix/themes/material"
-import { definePreset } from "@primeuix/themes"
-import PrimeVue from "primevue/config"
-import ToastService from "primevue/toastservice"
-import DialogService from "primevue/dialogservice"
+import Material from "@openvue/themes/material"
+import { definePreset } from "@openvue/themes"
+import OpenVue from "openvue/config"
+import ToastService from "openvue/toastservice"
+import DialogService from "openvue/dialogservice"
 import "temporal-polyfill/global"
 import "virtual:uno.css"
 import DefaultTheme from "vitepress/theme"
@@ -45,19 +45,19 @@ export default {
     // vue-i18n init
     app.use(i18n)
 
-    // PrimeVue init
-    app.use(PrimeVue, {
+    // OpenVue init
+    app.use(OpenVue, {
       theme: {
         preset: Preset,
         options: {
-          // CSS Layers cannot be used right now, otherwise PrimeVue Tab style
+          // CSS Layers cannot be used right now, otherwise OpenVue Tab style
           // will be lost (<button> style being reset in VitePress's base.css)
           //
           // https://github.com/vuejs/vitepress/issues/4425
           /*
           cssLayer: {
-            name: "primevue",
-            order: "theme, base, primevue",
+            name: "openvue",
+            order: "theme, base, openvue",
           },
           */
           darkModeSelector: false,

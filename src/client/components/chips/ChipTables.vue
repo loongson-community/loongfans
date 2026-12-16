@@ -368,10 +368,10 @@ import {
 } from "vue"
 import { useI18n } from "vue-i18n"
 
-// PrimeVue
-import Button from "primevue/button"
-import DataView from "primevue/dataview"
-import { useDialog } from "primevue/usedialog"
+// OpenVue
+import Button from "openvue/button"
+import DataView from "openvue/dataview"
+import { useDialog } from "openvue/usedialog"
 import MaterialSymbolsHelpOutline from "~icons/material-symbols/help-outline"
 
 import chipsDB from "virtual:loongfans-data/chips"
@@ -585,7 +585,7 @@ const isaStyleVariables = computed(() => `"${t("comma")}"`)
   margin: 20px 0;
 }
 
-/* PrimeVue DataView 样式覆盖 */
+/* OpenVue DataView 样式覆盖 */
 :deep(.p-dataview) {
   background: transparent;
 }

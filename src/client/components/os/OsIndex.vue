@@ -18,7 +18,7 @@
 
 <script setup lang="ts">
 import { computed, reactive } from "vue"
-import ToggleButton from "primevue/togglebutton"
+import ToggleButton from "openvue/togglebutton"
 import { useI18n } from "vue-i18n"
 
 import type { OSTag } from "@src/types/data"
