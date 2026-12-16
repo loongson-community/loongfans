@@ -15,7 +15,7 @@ This motherboard is the first 3A6000 motherboard released by Loongson and is gen
 | Manufacturer | Loongson Technology |
 | Form Factor | ATX (244×305mm) |
 | Processor | 3A6000-HV @ 2.5GHz |
-| Memory | DDR4 @ 3200MT/s (2 × DIMM), supports ECC† |
+| Memory | DDR4 @ 3200MT/s (2 × DIMM)<br />Support Unbuffered DIMM<br />Support ECC Unbuffered DIMM† |
 | Interfaces (PCIe) | 2 × PCIe 3.0 x16 (x8 lanes)<br />1 × PCIe 3.0 x4 (x4 lanes) |
 | Interfaces (USB) | USB 3.0 (2 × onboard, 2 × front panel)<br />USB 2.0 (2 × onboard, 4 × front panel) |
 | Interfaces (Storage) | 1 × NVMe (PCIe 3.0 x4)<br />4 × SATA 3.0 |

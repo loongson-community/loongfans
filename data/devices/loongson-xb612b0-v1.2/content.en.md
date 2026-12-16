@@ -17,7 +17,7 @@ Compared to the [AC612A0_V1.1](/en/devices/loongson-ac612a0-v1.1.md) based on Lo
 | Manufacturer | Loongson Technology |
 | Form Factor | mATX (244×244mm) |
 | Processor | 3B6000 (8/12/16 cores) @ 2.3/2.2/2.1GHz |
-| Memory | DDR4 @ 3200MT/s (2 × DIMM), supports Registered ECC |
+| Memory | DDR4 @ 3200MT/s (2 × DIMM)<br />Support Unbuffered DIMM<br />Support ECC Unbuffered DIMM<br />Support ECC Registered DIMM |
 | Interfaces (PCIe) | 1 × PCIe 4.0/3.0 x16 (x16 lanes)<br />1 × PCIe 4.0/3.0 x16 (x8 lanes)<br />1 × PCIe 3.0 x4 (x4 lanes) |
 | Interfaces (USB) | USB 3.0 (2 × onboard, 2 × front panel)<br />USB 2.0 (2 × onboard, 4 × front panel) |
 | Interfaces (Storage) | 2 × NVMe (PCIe 3.0 x4)<br />4 × SATA 3.0 |

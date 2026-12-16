@@ -15,7 +15,7 @@ L'EA EXCELSIOR NL60R-N17 est un ordinateur portable de 14 pouces équipé d'un p
 | Processeur | 3B6000M à 2,4 GHz |
 | Écran | 14 pouces, 2240 × 1400 (2,2K) ou 1920 × 1200 (WUXGA) |
 | Poids | 1,35 kg |
-| Mémoire | DDR4 à 3200 MT/s (1 × SODIMM), pas de mémoire intégrée |
+| Mémoire | DDR4 à 3200 MT/s (1 × SODIMM)<br />Prend en charge les barrettes DIMM de petit format (Small Outline DIMM)<br />Pas de mémoire intégrée |
 | Interfaces (USB) | 2 × USB 3.0<br />3 × USB-C† |
 | Interfaces (stockage) | 1 × NVMe (PCIe 3.0 x4)<br />1 × NVMe (PCIe 3.0 x1) |
 | Interfaces (réseau) | Un port Gigabit Ethernet |

@@ -9,7 +9,7 @@ La Loongson G2K30C0_v1.2 est une carte mère industrielle basée sur le Loongson
 <template #spec>
 
 | Catégorie | Spécifications |
-| ---- | ---- |
+| --- | --- |
 | Fabricant | Loongson Technology |
 | Format | 170 × 170 millimètres (ITX) |
 | Processeur | 2K3000 à 2,2 GHz |

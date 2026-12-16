@@ -13,7 +13,7 @@ The Loongson 2K3000 AI Evaluation Board is a development board launched by Loong
 | Manufacturer | Loongson Technology |
 | Form Factor | 168×126mm |
 | Processor | 2K3000 @ 2.2GHz |
-| Memory | DDR4 @ 3200MT/s (1 × SODIMM) |
+| Memory | DDR4 @ 3200MT/s (1 × SODIMM)<br />Support Small Outline DIMM |
 | Interfaces (USB) | USB 3.0 (2 × onboard, 1 × pin header interface)<br />USB 2.0 (3 × pins) |
 | Interfaces (Storage) | 1 × NVMe (PCIe 3.0 x4)<br />1 × microSD card slot<br />1 × SATA 3.0 |
 | Interfaces (Network) | 2 × GbE |

@@ -13,7 +13,7 @@
 | 厂商 | 龙芯中科 |
 | 板型 | 168×126mm |
 | 处理器 | 2K3000 @ 2.2GHz |
-| 内存 | DDR4 @ 3200MT/s (1 × SODIMM) |
+| 内存 | DDR4 @ 3200MT/s (1 × SODIMM)<br />支持小型内存模组 (Small Outline DIMM) |
 | 接口 (USB) | USB 3.0（2 × 板载、1 × 插针接口）<br />USB 2.0（3 × 插针） |
 | 接口（存储） | 1 × NVMe (PCIe 3.0 x4)<br />1 × microSD 卡槽<br />1 × SATA 3.0 |
 | 接口（网络） | 2 × GbE |

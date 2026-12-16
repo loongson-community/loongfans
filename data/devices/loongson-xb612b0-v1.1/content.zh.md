@@ -15,7 +15,7 @@
 | 厂商 | 龙芯中科 |
 | 板型 | mATX (244×244mm) |
 | 处理器 | 3B6000（8/12/16 核）@ 2.3/2.2/2.1GHz |
-| 内存 | DDR4 @ 3200MT/s (2 × DIMM)，支持 Registered ECC |
+| 内存 | DDR4 @ 3200MT/s (2 × DIMM)<br />支持非缓冲内存模组 (Unbuffered DIMM)<br />支持带错误校验功能的非缓冲内存模组 (ECC Unbuffered DIMM)<br />支持带错误校验功能的带寄存器缓冲内存模组 (ECC Registered DIMM) |
 | 接口 (PCIe) | 1 × PCIe 3.0 x16 (x16 信号)<br />1 × PCIe 3.0 x16 (x8 信号)<br />1 × PCIe 3.0 x4 (x4 信号) |
 | 接口 (USB) | USB 3.0（2 × 板载、2 × 前面板）<br />USB 2.0（2 × 板载、4 × 前面板） |
 | 接口（存储） | 2 × NVMe (PCIe 3.0 x4)<br />4 × SATA 3.0 |

@@ -9,7 +9,7 @@ Das Loongson G2K30C0_v1.2 ist ein Industrierechner-Mainboard auf Basis des Loong
 <template #spec>
 
 | Kategorie | Technische Daten |
-| ---- | ---- |
+| --- | --- |
 | Hersteller | Loongson Technology |
 | Formfaktor | 170 × 170 Millimeter (ITX) |
 | Prozessor | 2K3000 mit 2,2 GHz |

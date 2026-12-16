@@ -17,7 +17,7 @@ D'autres constructeurs ont également lancé des modèles dérivés inspirés de
 | Processeur | 3A6000 à 2,0 GHz |
 | Écran | 14 pouces, 2240 × 1400 (2,2K) ou 1920 × 1200 (WUXGA) |
 | Poids | 1,4 kg |
-| Mémoire | DDR4 à 3200 MT/s (1 × SODIMM), pas de mémoire intégrée |
+| Mémoire | DDR4 à 3200 MT/s (1 × SODIMM)<br />Prend en charge les barrettes DIMM de petit format (Small Outline DIMM)<br />Pas de mémoire intégrée |
 | Interfaces (USB) | 2 × USB 3.0<br />2 × USB-C† |
 | Interfaces (stockage) | 1 × NVMe (PCIe 3.0 x4) |
 | Interfaces (réseau) | Un port Gigabit Ethernet |
