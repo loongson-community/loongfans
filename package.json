@@ -20,7 +20,7 @@
   "dependencies": {
     "esbuild": "^0.28.2",
     "vite": "^8.4.3",
-    "vitepress": "2.0.0-alpha.20"
+    "vitepress": "2.0.0-alpha.21"
   },
   "devDependencies": {
     "@commander-js/extra-typings": "^15.1.0",
