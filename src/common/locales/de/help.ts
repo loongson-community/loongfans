@@ -1,4 +1,4 @@
-// Hinweis für Übersetzer: Die Einträge in dieser Datei unterstützen nun Markdown- und HTML-Syntax, daher werden wir sie einer zusätzlichen Überprüfung unterziehen.
+// Hinweis für Übersetzer: Diese Datei unterstützt nun Markdown- und HTML-Syntax.
 export default {
   basic: {
     series:

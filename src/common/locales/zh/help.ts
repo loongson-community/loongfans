@@ -1,4 +1,4 @@
-// 致译者: 这个文件内的词条现已支持 Markdown 和 HTML 语法，因此关于它我们会进行额外的审核。
+// 致译者: 这个文件内的词条现已支持 Markdown 和 HTML 语法。
 export default {
   basic: {
     series: "产品系列指该产品所属的系列。",
