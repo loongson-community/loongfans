@@ -1,4 +1,4 @@
-// For Translator: Entries in this file now support Markdown and HTML syntax, so we will conduct an additional review of them.
+// For Translator: This file now support Markdown and HTML syntax.
 export default {
   basic: {
     series:

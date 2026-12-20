@@ -1,4 +1,4 @@
-// À l'attention du traducteur : les entrées de ce fichier prennent désormais en charge les syntaxes Markdown et HTML ; nous allons donc procéder à une relecture supplémentaire de celles-ci.
+// À l'attention du traducteur : Ce fichier prend désormais en charge les syntaxes Markdown et HTML.
 export default {
   basic: {
     series:
