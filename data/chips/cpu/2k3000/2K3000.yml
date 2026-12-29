@@ -30,7 +30,7 @@ memory:
   max: "32 GiB (DDR4) / 16 GiB (LPDDR4)"
   types: "DDR4-3200 / LPDDR4-4266"
   channels: "1 (64-Bit) / 2 (32-Bit)"
-  ecc: true
+  ecc: false
 
 exp:
   io_name: "PCI Express"
