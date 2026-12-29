@@ -13,7 +13,7 @@ La Loongson G2K30C0_v1.2 est une carte mère industrielle basée sur le Loongson
 | Fabricant | Loongson Technology |
 | Format | 170 × 170 millimètres (ITX) |
 | Processeur | 2K3000 à 2,2 GHz |
-| Mémoire | DDR4 à 3200 MT/s (1 × SODIMM) |
+| Mémoire | DDR4 à 3200 MT/s (1 × SODIMM)<br />Prend en charge les barrettes DIMM de petit format (Small Outline DIMM) |
 | Interfaces (USB) | 2 ports USB 3.0<br />USB 2.0 (2 sur la carte, 6 sur broches) |
 | Interfaces (stockage) | 1 × NVMe (PCIe 3.0 x1)<br />1 × SATA 3.0 |
 | Interfaces (réseau) | 2 × Gigabit Ethernet (version optionnelle à un seul port) |
