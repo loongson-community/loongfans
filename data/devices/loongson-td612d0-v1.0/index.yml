@@ -10,4 +10,5 @@ image: "/images/devices/tbd.webp"
 spec: "3C6000/D series"
 tags: []
 downloads:
+  - uefi-fw-loongson-td612d0-v1.0-v5.0.0731_stable202611_package
   - uefi-fw-loongson-td612d0-v1.0-v5.0.0639_stable202608_package
