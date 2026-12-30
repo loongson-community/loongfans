@@ -10,4 +10,5 @@ image: "/images/devices/tbd.webp"
 spec: ""
 tags: []
 downloads:
+  - uefi-fw-loongson-td622z0-v1.1-v5.0.0732_stable202611_package
   - uefi-fw-loongson-td622z0-v1.1-v5.0.0639_stable202608_package
