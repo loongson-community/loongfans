@@ -1,0 +1,19 @@
+type: uefi-firmware
+version: "V1.1-8_V5.0.0731_stable202611_rel"
+size: 8388608
+date: "2026-12-18"
+sha256: "4e594cb39651d2c61480b55432457494c8ff4ded3fb81c938996d8a74f29010b"
+url: "https://fw.loongfans.cn/xb612b0-v1.1/EDK2608_xb612b0-v1.1-8_V5.0.0731-stable202611_rel_20261216173322_571f50c0.fd"
+description:
+  zh: |
+    本次更新主要涵盖关键组件更新、启动管理、文件系统、平台适配及安全与管理等功能，并更新芯片相关 PCIe PHY 及控制器逻辑参数、BMC 通信 IPMI 协议、Ext2/3/4 文件系统（EfiFs）和 Option ROM 模拟器（MultiArchUefiPkg）等模块。
+
+    <!-- truncate -->
+
+    <!--@include: ./changelogs/stable2611.md -->
+  en: |
+    This release focuses on key component updates, boot management, filesystems, platform support, security, and system management. It also updates parameters for chip-specific PCIe PHY and controller logic, the IPMI protocol implementation for BMC communication, the Ext2/3/4 filesystem driver (EfiFs), and the Option ROM emulator (MultiArchUefiPkg).
+
+    <!-- truncate -->
+
+    <!--@include: ./changelogs/stable2611.en.md -->
