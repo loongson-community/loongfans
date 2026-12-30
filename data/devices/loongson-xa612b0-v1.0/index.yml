@@ -12,6 +12,8 @@ tags:
   - 7a2000
   - desktop-mb
 downloads:
+  - uefi-fw-loongson-xa612b0-v1.0-v5.0.0731_stable202611_rel_mainline-dvfs
+  - uefi-fw-loongson-xa612b0-v1.0-v5.0.0731_stable202611_dbg_mainline-dvfs
   - uefi-fw-loongson-xa612b0-v1.0-v5.0.0639_stable202608_rel_mainline-dvfs
   - uefi-fw-loongson-xa612b0-v1.0-v5.0.0639_stable202608_dbg_mainline-dvfs
   - uefi-fw-loongson-xa612b0-v1.0-v5.0.0532_stable202605_rel
