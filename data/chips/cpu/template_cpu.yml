@@ -5,6 +5,9 @@ basic:
 
 # 如该产品有注意事项，指向该注意事项 Markdown 碎片的相对路径，相对于 parts/ 目录
 # notesPath: ""
+# 需要在注意事项上显示角标的字段路径，顺序与注意事项片段中的有序列表条目一致；
+# 同一脚注对应多个字段时使用数组分组，例如 ["memory.ecc", ["exp.sata", "exp.usb"]]
+# footnotes: []
 
 ext_info:
   pic: ""

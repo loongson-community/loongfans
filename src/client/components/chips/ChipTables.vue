@@ -53,6 +53,10 @@
                       }}</span>
                     </span>
                     <span v-else>{{ commonData.basic[key] }}</span>
+                    <ChipFootnote
+                      :path="'basic.' + key"
+                      :footnotes="commonData.footnotes"
+                    />
                   </div>
                 </div>
               </div>
@@ -80,7 +84,13 @@
                       <MaterialSymbolsHelpOutline />
                     </a>
                   </label>
-                  <div class="value">{{ cpuData?.cpu[key] }}</div>
+                  <div class="value">
+                    {{ cpuData?.cpu[key]
+                    }}<ChipFootnote
+                      :path="'cpu.' + key"
+                      :footnotes="commonData.footnotes"
+                    />
+                  </div>
                 </div>
               </div>
             </div>
@@ -99,7 +109,13 @@
               <div v-for="(key, idx) in props.fields.chipset" :key="idx">
                 <div class="field">
                   <label>{{ $t(`chips.chipset.${key}`) }}</label>
-                  <div class="value">{{ chipsetData?.chipset[key] }}</div>
+                  <div class="value">
+                    {{ chipsetData?.chipset[key]
+                    }}<ChipFootnote
+                      :path="'chipset.' + key"
+                      :footnotes="commonData.footnotes"
+                    />
+                  </div>
                 </div>
               </div>
             </div>
@@ -126,6 +142,10 @@
                       <span v-else>{{ $t("chips.status.no") }}</span>
                     </span>
                     <span v-else>{{ gpuData[key] }}</span>
+                    <ChipFootnote
+                      :path="'gpu.' + key"
+                      :footnotes="commonData.footnotes"
+                    />
                   </div>
                 </div>
               </div>
@@ -166,6 +186,10 @@
                       }}</span>
                     </span>
                     <span v-else>{{ cpuData.memory[key] }}</span>
+                    <ChipFootnote
+                      :path="'memory.' + key"
+                      :footnotes="commonData.footnotes"
+                    />
                   </div>
                 </div>
               </div>
@@ -220,6 +244,10 @@
                       <span v-else>N/A</span>
                     </span>
                     <span v-else>{{ commonData.exp[key] || "N/A" }}</span>
+                    <ChipFootnote
+                      :path="'exp.' + key"
+                      :footnotes="commonData.footnotes"
+                    />
                   </div>
                 </div>
               </div>
@@ -262,6 +290,10 @@
                   </label>
                   <div class="value">
                     {{ commonData.package[key] || "N/A" }}
+                    <ChipFootnote
+                      :path="'package.' + key"
+                      :footnotes="commonData.footnotes"
+                    />
                   </div>
                 </div>
               </div>
@@ -296,6 +328,10 @@
                     <span v-else-if="cpuData.power[key] == false">{{
                       $t("chips.status.unsupported")
                     }}</span>
+                    <ChipFootnote
+                      :path="'power.' + key"
+                      :footnotes="commonData.footnotes"
+                    />
                   </div>
                 </div>
               </div>
@@ -346,6 +382,10 @@
                       <span v-if="!cpuData.technologies[key]">N/A</span>
                     </template>
                     <span v-else>{{ cpuData.technologies[key] }}</span>
+                    <ChipFootnote
+                      :path="'technologies.' + key"
+                      :footnotes="commonData.footnotes"
+                    />
                   </div>
                 </div>
               </div>
@@ -382,6 +422,7 @@ import type {
   CPUInfoItem,
 } from "@src/types/data"
 import * as ChipDescriptions from "./ChipDescriptions.vue"
+import ChipFootnote from "./ChipFootnote.vue"
 import type { ChipFieldsDescriptor } from "./fields"
 
 const { t } = useI18n()

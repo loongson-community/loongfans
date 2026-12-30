@@ -4,6 +4,7 @@ basic:
   market: 2
 
 notesPath: "chips/2k3000.md"
+footnotes: ["memory.ecc", ["exp.usb_5gbps", "exp.sata"]]
 
 ext_info:
   pic: "/images/chips/cpu/3B6000M.webp"

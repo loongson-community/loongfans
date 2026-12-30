@@ -94,7 +94,26 @@ class RouteCompiler {
         `../../../pages/parts/${this.localePart}${value.notesPath}`,
         import.meta.url,
       )
-      content = await readFile(notesURL, "utf-8")
+      const notesContent = await readFile(notesURL, "utf-8")
+
+      // Add anchors and back-reference links to the ordered list items so
+      // ChipFootnote can link to them.
+      let footnoteIndex = 0
+      content = notesContent.replace(/^\d+\.\s+.*$/gm, (line) => {
+        footnoteIndex += 1
+        const number = footnoteIndex
+        const entry = value.footnotes?.[number - 1]
+        const count =
+          entry === undefined ? 0 : Array.isArray(entry) ? entry.length : 1
+        const backrefs = Array.from({ length: count }, (_, subId) => {
+          const suffix = subId > 0 ? `:${subId}` : ""
+          return ` <a href="#footnote-ref${number}${suffix}" class="footnote-backref">↩︎</a>`
+        }).join("")
+        return (
+          line.replace(/^(\d+\.\s+)/, `$1<a id="footnote${number}"></a>`) +
+          backrefs
+        )
+      })
     }
 
     return {
