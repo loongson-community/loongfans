@@ -3,6 +3,9 @@ basic:
   series: 2K1500
   market: 4
 
+notesPath: "chips/2k1500.md"
+footnotes: ["memory.ecc"]
+
 ext_info:
   pic: "/images/chips/cpu/2K1500.webp"
   manual: ""

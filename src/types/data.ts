@@ -118,6 +118,7 @@ export interface CPUMicroarchitectureSpecs {
 export interface ChipCommonInfo {
   basic: ChipBasicInfo
   notesPath?: string
+  footnotes?: (string | string[])[]
   ext_info: ChipExtendedInfo
   exp: ChipInterfaceSpecs
   package: ChipPackageSpecs

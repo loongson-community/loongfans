@@ -4,6 +4,7 @@ basic:
   market: 4
 
 notesPath: "chips/2k0500.md"
+footnotes: ["exp.sata", "exp.gpio"]
 
 ext_info:
   pic: "/images/chips/cpu/2K0500.webp"
