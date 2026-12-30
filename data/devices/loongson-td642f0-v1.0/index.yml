@@ -10,5 +10,7 @@ image: "/images/devices/tbd.webp"
 spec: ""
 tags: []
 downloads:
+  - uefi-fw-loongson-td642f0-v1.0-v5.0.0731_stable202611_rel_mainline-dvfs
+  - uefi-fw-loongson-td642f0-v1.0-v5.0.0731_stable202611_dbg_mainline-dvfs
   - uefi-fw-loongson-td642f0-v1.0-v5.0.0639_stable202608_rel_mainline-dvfs
   - uefi-fw-loongson-td642f0-v1.0-v5.0.0639_stable202608_dbg_mainline-dvfs
