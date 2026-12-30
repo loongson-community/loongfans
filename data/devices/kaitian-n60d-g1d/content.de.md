@@ -15,13 +15,13 @@ Das Lenovo Kaitian N60d-G1d ist ein 14-Zoll-Laptop, der auf dem Loongson 3A6000 
 | Speicher | DDR4 mit 3200 MT/s (1 × SODIMM)<br />Unterstützt SO-DIMMs (Small Outline DIMM) |
 | Bildschirm | 14 Zoll, 2240 × 1400 (2,2K) oder 1920 × 1200 (WUXGA) |
 | Gewicht | 1,5 kg |
-| Schnittstellen (USB) | 2 × USB 3.0<br />2 × USB-C† |
+| Schnittstellen (USB) | 2 × USB 3.0<br />2 × USB-C[^1] |
 | Schnittstellen (Speicher) | 1 × NVMe (PCIe 3.0 x4) |
 | Schnittstellen (Netzwerk) | Ein Gigabit-Ethernet |
 | Schnittstellen (Video) | ein HDMI-Anschluss |
 | Schnittstellen (Sonstiges) | 1 × 3,5-mm-Kopfhörer-/Mikrofonbuchse<br />1 × Kamera |
 
-†: Eine der USB-C-Schnittstellen kann zum Aufladen verwendet werden.
+[^1]: Eine der USB-C-Schnittstellen kann zum Aufladen verwendet werden.
 
 </template>
 

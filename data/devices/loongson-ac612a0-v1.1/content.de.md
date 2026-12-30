@@ -21,10 +21,10 @@ Dieses Motherboard ist ein Einstiegsmodell mit Loongson 3C6000/S-Prozessor, das 
 | Schnittstellen (Speicher) | 1 × NVMe (PCIe 3.0 x4)<br />4 × SATA 3.0<br />1 × SFF-8654-4i-Schnittstelle |
 | Schnittstellen (Netzwerk) | 2 × Gigabit-Ethernet |
 | Schnittstellen (Video) | Ein VGA-Anschluss |
-| Schnittstellen (Sonstiges) | 1 × BMC-Modulschnittstelle†‡<br />1 × BMC-Netzwerkschnittstelle<br />1 Satz 3,5-mm-Schnittstellen (Eingang, Ausgang)<br />1 × serielle RS-232-Schnittstelle (DB-9) |
+| Schnittstellen (Sonstiges) | 1 × BMC-Modulschnittstelle[^1][^2]<br />1 × BMC-Netzwerkschnittstelle<br />1 Satz 3,5-mm-Schnittstellen (Eingang, Ausgang)<br />1 × serielle RS-232-Schnittstelle (DB-9) |
 
-- †: Unterstützt BMC-Module auf Basis von AST2500 oder Loongson 2K0500.
-- ‡: Es gibt auch eine Version dieses Motherboards, die als „nur für den heimischen Markt (chinesische Komponenten)“ bezeichnet wird und über keinen Steckplatz für BMC-Module verfügt.
+[^1]: Unterstützt BMC-Module auf Basis von AST2500 oder Loongson 2K0500.  
+[^2]: Es gibt auch eine Version dieses Motherboards, die als „nur für den heimischen Markt (chinesische Komponenten)“ bezeichnet wird und über keinen Steckplatz für BMC-Module verfügt.
 
 </template>
 

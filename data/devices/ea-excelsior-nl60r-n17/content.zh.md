@@ -16,13 +16,13 @@
 | 屏幕 | 14 英寸，2880×1800 (2.8K) 或 1920x1200 (WUXGA) |
 | 重量 | 1.35kg |
 | 内存 | DDR4 @ 3200MT/s (1 × SODIMM)<br />支持小型内存模组 (Small Outline DIMM)<br />无板载内存 |
-| 接口 (USB) | 2 × USB 3.0<br />3 × USB-C† |
+| 接口 (USB) | 2 × USB 3.0<br />3 × USB-C[^1] |
 | 接口（存储） | 1 × NVMe (PCIe 3.0 x4)<br />1 × NVMe (PCIe 3.0 x1) |
 | 接口（网络） | 1 × GbE |
 | 接口（视频） | 1 × HDMI |
 | 接口（其他） | 1 × 3.5mm 耳机耳麦口<br />1 × 1080p 摄像头 |
 
-†：其中一个 USB-C 接口可用于充电。
+[^1]: 其中一个 USB-C 接口可用于充电。
 
 </template>
 

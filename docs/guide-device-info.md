@@ -143,9 +143,9 @@ Vue `<template>` slot 块的片段，由 `DeviceDetail` 组件渲染。
 脚注放在表格之后：
 
 ```markdown
-| 接口（USB） | 1× USB-C †, 2× USB 2.0 |
+| 接口（USB） | 1× USB-C [^1], 2× USB 2.0 |
 
-†：其中一个 USB-C 接口仅可用于为板卡供电，无数据功能。
+[^1]: 其中一个 USB-C 接口仅可用于为板卡供电，无数据功能。
 ```
 
 #### `#known-issues` — 已知问题

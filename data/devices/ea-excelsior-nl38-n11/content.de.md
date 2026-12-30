@@ -18,13 +18,13 @@ Auch andere Hersteller haben auf der Grundlage dieses Designs abgeleitete Modell
 | Bildschirm | 14 Zoll, 2240 × 1400 (2,2K) oder 1920 × 1200 (WUXGA) |
 | Gewicht | 1,4 kg |
 | Speicher | DDR4 mit 3200 MT/s (1 × SODIMM)<br />Unterstützt SO-DIMMs (Small Outline DIMM)<br />Kein integrierter Speicher |
-| Schnittstellen (USB) | 2 × USB 3.0<br />2 × USB-C† |
+| Schnittstellen (USB) | 2 × USB 3.0<br />2 × USB-C[^1] |
 | Schnittstellen (Speicher) | 1 × NVMe (PCIe 3.0 x4) |
 | Schnittstellen (Netzwerk) | Ein Gigabit-Ethernet |
 | Schnittstellen (Video) | ein HDMI-Anschluss |
 | Schnittstellen (Sonstiges) | 1 × 3,5-mm-Kopfhörer-/Mikrofonbuchse<br />1 × 720p-Kamera |
 
-†: Zum Laden darf nur eine der beiden USB-C-Schnittstellen verwendet werden.
+[^1]: Zum Laden darf nur eine der beiden USB-C-Schnittstellen verwendet werden.
 
 </template>
 
