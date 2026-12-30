@@ -10,4 +10,5 @@ image: "/images/devices/tbd.webp"
 spec: "3C6000/Q series"
 tags: []
 downloads:
+  - uefi-fw-loongson-te622z0-v1.1-v5.0.0731_stable202611_package
   - uefi-fw-loongson-te622z0-v1.1-v5.0.0639_stable202608_package
