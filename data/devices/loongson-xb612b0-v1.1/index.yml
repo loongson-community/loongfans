@@ -12,6 +12,14 @@ tags:
   - 7a2000
   - desktop-mb
 downloads:
+  - uefi-fw-loongson-xb612b0-v1.1-12-v5.0.0731_stable202611_rel
+  - uefi-fw-loongson-xb612b0-v1.1-12-v5.0.0731_stable202611_rel_mainline-dvfs
+  - uefi-fw-loongson-xb612b0-v1.1-12-v5.0.0731_stable202611_dbg
+  - uefi-fw-loongson-xb612b0-v1.1-12-v5.0.0731_stable202611_dbg_mainline-dvfs
+  - uefi-fw-loongson-xb612b0-v1.1-8-v5.0.0731_stable202611_rel
+  - uefi-fw-loongson-xb612b0-v1.1-8-v5.0.0731_stable202611_rel_mainline-dvfs
+  - uefi-fw-loongson-xb612b0-v1.1-8-v5.0.0731_stable202611_dbg
+  - uefi-fw-loongson-xb612b0-v1.1-8-v5.0.0731_stable202611_dbg_mainline-dvfs
   - uefi-fw-loongson-xb612b0-v1.1-12-v5.0.0529_stable202605_rel
   - uefi-fw-loongson-xb612b0-v1.1-12-v5.0.0529_stable202605_dbg
   - uefi-fw-loongson-xb612b0-v1.1-8-v5.0.0529_stable202605_rel
