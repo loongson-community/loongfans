@@ -14,13 +14,13 @@ Das Loongson 2K0300 „Hummingbird“ ist ein Entwicklungsboard, das auf dem Loo
 | Formfaktor | 93 mal 63 Millimeter |
 | Prozessor | 2K0300 mit 1,0 GHz |
 | Speicher | 512 MiB DDR4 (integriert) |
-| Schnittstellen (USB) | 2 × USB 2.0<br />1 × USB-C† |
+| Schnittstellen (USB) | 2 × USB 2.0<br />1 × USB-C[^1] |
 | Schnittstellen (Speicher) | 8 GB eMMC (integriert) |
 | Schnittstellen (Netzwerk) | Ein Gigabit-Ethernet |
 | Schnittstellen (Video) | 1 × LCD-Ausgang |
 | Schnittstellen (Sonstiges) | 2 × SPI<br />4 × PWM<br />4 × CAN-FD<br />40-poliger GPIO |
 
-†: Die USB-C-Schnittstelle kann nur zur Stromversorgung und für serielle Verbindungen genutzt werden.
+[^1]: Die USB-C-Schnittstelle kann nur zur Stromversorgung und für serielle Verbindungen genutzt werden.
 
 </template>
 
