@@ -1,0 +1,20 @@
+type: uefi-firmware
+version: "V1.1_V5.0.0731_stable202611_dbg"
+size: 8388608
+date: "2026-12-18"
+sha256: "eda649cc4a35587cc5a2fa742d8e8f1eea61b461c6a29a2f3b26afc48528ff63"
+url: "https://fw.loongfans.cn/opi-nova-v1.1/EDK2608_OrangePi-Nova-V1.1_V5.0.0731-stable202611_dbg_20261216174030_083909bf.fd"
+debug: true
+description:
+  zh: |
+    本次更新主要涵盖关键组件更新、启动管理、文件系统、平台适配及安全与管理等功能，并更新芯片相关 PCIe PHY 及控制器逻辑参数、BMC 通信 IPMI 协议、Ext2/3/4 文件系统（EfiFs）和 Option ROM 模拟器（MultiArchUefiPkg）等模块。
+
+    <!-- truncate -->
+
+    <!--@include: ./changelogs/stable2611.md -->
+  en: |
+    This release focuses on key component updates, boot management, filesystems, platform support, security, and system management. It also updates parameters for chip-specific PCIe PHY and controller logic, the IPMI protocol implementation for BMC communication, the Ext2/3/4 filesystem driver (EfiFs), and the Option ROM emulator (MultiArchUefiPkg).
+
+    <!-- truncate -->
+
+    <!--@include: ./changelogs/stable2611.en.md -->
