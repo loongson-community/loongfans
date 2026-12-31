@@ -258,7 +258,6 @@ const formattedSize = computed(() => {
    */
   margin: 0;
   border-top: none;
-  font-size: inherit;
   line-height: 28px;
   letter-spacing: inherit;
 }
